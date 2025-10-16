@@ -1,0 +1,5 @@
+{
+  "name": "puntuali",
+  "description": "Una aplicación para organizar y gestionar eficientemente tu vida académica. Realiza un seguimiento de tu horario de clases, recibe recordatorios y accede a los detalles de cada materia. Personaliza tu experiencia con preferencias de tema e idioma para un viaje de usuario personalizado.",
+  "requestFramePermissions": []
+}

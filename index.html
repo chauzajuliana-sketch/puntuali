@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>puntuali</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --color-blue-600: #2563eb;
+        --color-blue-400: #60a5fa;
+        --color-emerald-500: #10b981;
+        --color-emerald-400: #34d399;
+        
+        --color-bg-light: #f3f4f6; /* gray-100 */
+        --color-text-light: #1f2937; /* gray-800 */
+        --color-card-bg-light: #ffffff;
+        --color-border-light: #e5e7eb; /* gray-200 */
+
+        --color-bg-dark: #0f172a; /* slate-900 */
+        --color-text-dark: #e2e8f0; /* gray-200 */
+        --color-card-bg-dark: #1e293b; /* slate-800 */
+        --color-border-dark: #334155; /* slate-700 */
+      }
+
+      body {
+        background-color: var(--color-bg-light);
+        color: var(--color-text-light);
+        font-family: 'Inter', sans-serif;
+      }
+
+      .dark body {
+        background-color: var(--color-bg-dark);
+        color: var(--color-text-dark);
+      }
+
+      /* Auth Page Styles */
+      .auth-container {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        padding: 1rem;
+      }
+
+      .auth-card {
+        width: 100%;
+        max-width: 28rem;
+        background-color: var(--color-card-bg-light);
+        border: 1px solid var(--color-border-light);
+        border-radius: 0.75rem;
+        padding: 2rem;
+        box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+      }
+
+      .dark .auth-card {
+        background-color: var(--color-card-bg-dark);
+        border-color: var(--color-border-dark);
+      }
+
+      .auth-title {
+        font-size: 1.875rem;
+        font-weight: 700;
+        text-align: center;
+        color: var(--color-text-light);
+      }
+
+      .dark .auth-title {
+        color: var(--color-text-dark);
+      }
+
+      .auth-input {
+        display: block;
+        width: 100%;
+        padding: 0.75rem;
+        border-radius: 0.375rem;
+        border: 1px solid #d1d5db; /* gray-300 */
+        background-color: #f9fafb; /* gray-50 */
+        color: var(--color-text-light);
+      }
+      .dark .auth-input {
+        border-color: #4b5563; /* slate-600 */
+        background-color: #334155; /* slate-700 */
+        color: var(--color-text-dark);
+      }
+      .auth-input:focus {
+        outline: 2px solid transparent;
+        outline-offset: 2px;
+        border-color: var(--color-blue-600);
+        box-shadow: 0 0 0 2px var(--color-blue-600);
+      }
+      .auth-input::placeholder {
+        color: #9ca3af;
+      }
+      .dark .auth-input::placeholder {
+        color: #6b7280;
+      }
+
+      .auth-button {
+        width: 100%;
+        padding: 0.75rem 1rem;
+        font-weight: 600;
+        color: white;
+        background-color: var(--color-blue-600);
+        border: none;
+        border-radius: 0.375rem;
+        cursor: pointer;
+        transition: background-color 0.2s;
+      }
+      .auth-button:hover {
+        background-color: #1d4ed8;
+      }
+
+      .auth-link {
+        font-size: 0.875rem;
+        color: var(--color-blue-600);
+        background: none;
+        border: none;
+        padding: 0;
+        cursor: pointer;
+        text-decoration: none;
+        transition: color 0.2s;
+      }
+      .auth-link:hover {
+        color: #1d4ed8;
+        text-decoration: underline;
+      }
+      .dark .auth-link {
+        color: var(--color-blue-400);
+      }
+      .dark .auth-link:hover {
+        color: #93c5fd;
+      }
+    </style>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+          },
+        },
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.22.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
